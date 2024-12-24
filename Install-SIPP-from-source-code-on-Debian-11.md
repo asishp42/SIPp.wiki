@@ -1,4 +1,4 @@
-# Welcome to the SIPp wiki!
+# Install Pre-requisites
 
 sudo apt install build-essential
 sudo apt update
