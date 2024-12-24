@@ -24,6 +24,8 @@ There are four options to compile SIPp
 3.	With PCAP play support:
 4.	With SCTP support:
 
+To combine all the options
+
 `cmake . -DUSE_SSL=1 -DUSE_PCAP=1 -DUSE_SCTP=1`
 
 `make`
